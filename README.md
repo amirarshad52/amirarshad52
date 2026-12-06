@@ -101,11 +101,12 @@ A Machine Learning project that classifies SMS messages as Spam or Ham (Not Spam
 
 ---
 
+
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amirarshad52&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=amirarshad52&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirarshad52&layout=compact&theme=tokyonight)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=amirarshad52&layout=compact&theme=tokyonight)
 
 ---
 
