@@ -4,17 +4,41 @@
 
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aamir-arshad-40531725a/) [![All repositories](https://img.shields.io/badge/All_repositories-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52?tab=repositories)
 
-**BS Artificial Intelligence · University of Lahore · Pakistan**
+**BS Artificial Intelligence student · University of Lahore · Pakistan**
 
-I build web apps for campus libraries and bring machine learning models into the browser.
+I’m Amir Arshad. I build machine learning tools that run in the browser and campus library software with C# and ASP.NET Core.
 
 </div>
+
+## 🧠 Machine learning demos
+
+Try either demo without signing in. Both models run in your browser, so your inputs stay on your device.
+
+### [SMS Spam Detector](https://github.com/amirarshad52/SMS-Spam-Collection-Dataset)
+
+Paste an English text message and select **Check message**. The classifier looks for short character patterns to distinguish spam from ordinary texts.
+
+[![Live demo](https://img.shields.io/badge/Live_demo-087F71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sms-spam-detector-amirarshad52.mauvejam4096.chatgpt.site) [![Source code](https://img.shields.io/badge/Source_code-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52/SMS-Spam-Collection-Dataset)
+
+**[Spam detection results](https://github.com/amirarshad52/SMS-Spam-Collection-Dataset#evaluation)** · 99.33% precision and 92.52% recall across five stratified folds on 5,157 unique messages. The model missed 48 spam messages.
+
+`Python`  `TF-IDF`  `Linear SVM`  `JavaScript`
+
+### [Social Media Impact Predictor](https://github.com/amirarshad52/social-media-impact-on-life-predictor)
+
+Change one answer in a sample student profile and see whether the prediction shifts between Beneficial, Neutral and Negative. The model learns patterns in the student dataset and cannot establish cause and effect.
+
+[![Live demo](https://img.shields.io/badge/Live_demo-087F71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://social-media-impact-amirarshad52.mauvejam4096.chatgpt.site) [![Source code](https://img.shields.io/badge/Source_code-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52/social-media-impact-on-life-predictor)
+
+**[Model evaluation](https://github.com/amirarshad52/social-media-impact-on-life-predictor#limitations)** · Gradient Boosting scored 93.53% macro F1 on 900 held-out records. Only 33 belonged to the Negative class.
+
+`Python`  `scikit-learn`  `FastAPI`  `Vite`
 
 ## 📚 Library applications
 
 ### [Library Management System](https://github.com/amirarshad52/Library-Management-System-LMS)
 
-Find a book across campus and see which copies are available. Staff can issue and return individual copies, while managers track borrowing at their branch.
+One title can have copies in several branches. I track each copy separately so students can find an available copy even when another is on loan.
 
 [![Live demo](https://img.shields.io/badge/Live_demo-087F71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amirarshad-lms.runasp.net/) [![Sign in with Google](https://img.shields.io/badge/Sign_in_with_Google-4056B4?style=for-the-badge&logo=google&logoColor=white)](https://amirarshad-lms.runasp.net/Account/Login) [![Source code](https://img.shields.io/badge/Source_code-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52/Library-Management-System-LMS)
 
@@ -24,33 +48,11 @@ Find a book across campus and see which copies are available. Staff can issue an
 
 ### [University Library Management System](https://github.com/amirarshad52/UniversityLibraryManagementSystem)
 
-Students can review their borrowing history. Staff manage copies across branches, and administrators can view reports for the whole university.
+**Local setup only.** Students can review their borrowing history. Staff manage copies across branches, and administrators can view reports for the whole university.
 
 [![Local setup](https://img.shields.io/badge/Local_setup-4056B4?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/amirarshad52/UniversityLibraryManagementSystem#getting-started) [![Source code](https://img.shields.io/badge/Source_code-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52/UniversityLibraryManagementSystem)
 
-⚠️ The hosted demo at [ulms.online](https://ulms.online) is currently unavailable. Use the setup guide to run it locally.
-
 `C#`  `ASP.NET Core MVC`  `Entity Framework 6`  `MySQL`
-
-## 🧠 Machine learning demos
-
-Both demos run locally in your browser. Your inputs stay on your device.
-
-### [SMS Spam Detector](https://github.com/amirarshad52/SMS-Spam-Collection-Dataset)
-
-Paste an English text message and select **Check message**. The classifier looks for short character patterns to distinguish spam from ordinary texts.
-
-[![Live demo](https://img.shields.io/badge/Live_demo-087F71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sms-spam-detector-amirarshad52.mauvejam4096.chatgpt.site) [![Source code](https://img.shields.io/badge/Source_code-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52/SMS-Spam-Collection-Dataset)
-
-`Python`  `TF-IDF`  `Linear SVM`  `JavaScript`
-
-### [Social Media Impact Predictor](https://github.com/amirarshad52/social-media-impact-on-life-predictor)
-
-Try a student profile, then change one answer to see how the model’s prediction changes. It predicts one of three labels from the dataset — **Beneficial**, **Neutral**, or **Negative**.
-
-[![Live demo](https://img.shields.io/badge/Live_demo-087F71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://social-media-impact-amirarshad52.mauvejam4096.chatgpt.site) [![Source code](https://img.shields.io/badge/Source_code-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52/social-media-impact-on-life-predictor)
-
-`Python`  `scikit-learn`  `FastAPI`  `Vite`
 
 <details>
 <summary><strong>🛠️ Technical skills</strong></summary>
