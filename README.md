@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/amirarshad52/amirarshad52/main/assets/amir-banner.svg" width="100%" alt="Amir Arshad — AI and Web Development">
+<img src="https://raw.githubusercontent.com/amirarshad52/amirarshad52/main/assets/amir-banner.svg" width="100%" alt="Aamir Arshad — AI and Web Development">
 
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aamir-arshad-40531725a/) [![All repositories](https://img.shields.io/badge/All_repositories-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52?tab=repositories)
 
 **BS Artificial Intelligence student · University of Lahore · Pakistan**
 
-I’m Amir Arshad. I build machine learning tools that run in the browser and campus library software with C# and ASP.NET Core.
+I’m Aamir Arshad. I build machine learning tools that run in the browser and campus library software with C# and ASP.NET Core.
 
 </div>
 
