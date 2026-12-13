@@ -1,21 +1,59 @@
+<div align="center">
 
-# Hi, I'm Amir Arshad 👋
+<img src="https://raw.githubusercontent.com/amirarshad52/amirarshad52/main/assets/amir-banner.svg" width="100%" alt="Amir Arshad — AI and Web Development">
 
-### 🎓 BS Artificial Intelligence Student | Aspiring AI & Software Developer
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aamir-arshad-40531725a/) [![All repositories](https://img.shields.io/badge/All_repositories-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52?tab=repositories)
 
-I'm a Bachelor of Science in Artificial Intelligence (BS AI) student at the University of Lahore, Pakistan.
+**BS Artificial Intelligence · University of Lahore · Pakistan**
 
-I am passionate about Artificial Intelligence, Machine Learning, and Full-Stack Web Development. I enjoy building practical software applications, exploring new technologies, and improving my programming and problem-solving skills through hands-on projects.
+I build web apps for campus libraries and bring machine learning models into the browser.
 
-- 🎓 BS Artificial Intelligence — University of Lahore
-- 🤖 Interested in Artificial Intelligence & Machine Learning
-- 💻 Developing Full-Stack Web Applications
-- 📚 Working on academic and practical software projects
-- 🌱 Continuously learning and improving my technical skills
+</div>
 
----
+## 📚 Library applications
 
-## 🛠️ Technical Skills
+### [Library Management System](https://github.com/amirarshad52/Library-Management-System-LMS)
+
+Find a book across campus and see which copies are available. Staff can issue and return individual copies, while managers track borrowing at their branch.
+
+[![Live demo](https://img.shields.io/badge/Live_demo-087F71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amirarshad-lms.runasp.net/) [![Sign in with Google](https://img.shields.io/badge/Sign_in_with_Google-4056B4?style=for-the-badge&logo=google&logoColor=white)](https://amirarshad-lms.runasp.net/Account/Login) [![Source code](https://img.shields.io/badge/Source_code-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52/Library-Management-System-LMS)
+
+> Students need a Google-verified University of Lahore email. Staff and administrators use the Google account assigned to their role.
+
+`C#`  `.NET 10`  `ASP.NET Core MVC`  `EF Core 10`  `SQL Server`
+
+### [University Library Management System](https://github.com/amirarshad52/UniversityLibraryManagementSystem)
+
+Students can review their borrowing history. Staff manage copies across branches, and administrators can view reports for the whole university.
+
+[![Local setup](https://img.shields.io/badge/Local_setup-4056B4?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/amirarshad52/UniversityLibraryManagementSystem#getting-started) [![Source code](https://img.shields.io/badge/Source_code-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52/UniversityLibraryManagementSystem)
+
+⚠️ The hosted demo at [ulms.online](https://ulms.online) is currently unavailable. Use the setup guide to run it locally.
+
+`C#`  `ASP.NET Core MVC`  `Entity Framework 6`  `MySQL`
+
+## 🧠 Machine learning demos
+
+Both demos run locally in your browser. Your inputs stay on your device.
+
+### [SMS Spam Detector](https://github.com/amirarshad52/SMS-Spam-Collection-Dataset)
+
+Paste an English text message and select **Check message**. The classifier looks for short character patterns to distinguish spam from ordinary texts.
+
+[![Live demo](https://img.shields.io/badge/Live_demo-087F71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sms-spam-detector-amirarshad52.mauvejam4096.chatgpt.site) [![Source code](https://img.shields.io/badge/Source_code-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52/SMS-Spam-Collection-Dataset)
+
+`Python`  `TF-IDF`  `Linear SVM`  `JavaScript`
+
+### [Social Media Impact Predictor](https://github.com/amirarshad52/social-media-impact-on-life-predictor)
+
+Try a student profile, then change one answer to see how the model’s prediction changes. It predicts one of three labels from the dataset — **Beneficial**, **Neutral**, or **Negative**.
+
+[![Live demo](https://img.shields.io/badge/Live_demo-087F71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://social-media-impact-amirarshad52.mauvejam4096.chatgpt.site) [![Source code](https://img.shields.io/badge/Source_code-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52/social-media-impact-on-life-predictor)
+
+`Python`  `scikit-learn`  `FastAPI`  `Vite`
+
+<details>
+<summary><strong>🛠️ Technical skills</strong></summary>
 
 ### Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -39,83 +77,4 @@ I am passionate about Artificial Intelligence, Machine Learning, and Full-Stack 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
----
-
-## 🚀 Featured Projects
-
-### 📚 Library Management System (LMS)
-A role-based web application designed to manage multiple libraries, book catalogues, physical book copies, students, and borrowing operations.
-
-**Key Features:**
-- Admin, Library Manager, Staff, and Student roles
-- Book issuing and returning management
-- Gmail notifications for book issue and return
-- Internal real-time style chat interface for Admin, Library Manager, and Staff communication
-- Dashboard, reports, and library management
-
-**Tech Stack:** C#, .NET 10, ASP.NET Core MVC, Entity Framework Core, SQL Server
-
-🔗 [View Repository](https://github.com/amirarshad52/Library-Management-System-LMS)
-
-### 🏛️ University Library Management System (ULMS)
-A web-based library management application with centralized book catalogue and multiple library operations.
-
-**Key Features:**
-- Admin, Staff, and Student areas
-- Multiple library management
-- Book issuing and returning
-- Borrowing history and reports
-- Google Sign-In
-
-**Tech Stack:** ASP.NET Core MVC, C#, Entity Framework 6, MySQL, HTML, CSS, JavaScript
-
-🌐 [Live Website](https://ulms.online)
-🔗 [View Repository](https://github.com/amirarshad52/UniversityLibraryManagementSystem)
-
-### 🤖 Impact of Social Media on Life — ML Project
-A supervised Machine Learning project that predicts the impact of social media on students as Beneficial, Neutral, or Negative.
-
-**Key Features:**
-- Data preprocessing and exploratory data analysis
-- Logistic Regression, Random Forest, and Gradient Boosting
-- Model evaluation using Accuracy and Macro F1-score
-- Best Test Accuracy: 97.33%
-- Model saving using Joblib
-
-**Tech Stack:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Joblib
-
-🔗 [View Repository](https://github.com/amirarshad52/Social_media_impact_on_life-ML-Project)
-
-### 📩 SMS Spam Classification
-A Machine Learning project that classifies SMS messages as Spam or Ham (Not Spam).
-
-**Key Features:**
-- Text preprocessing
-- Feature extraction
-- Supervised Machine Learning
-- Model evaluation using Accuracy, Precision, Recall, and F1-score
-
-**Tech Stack:** Python, Machine Learning, NLP, Scikit-learn
-
-🔗 [View Repository](https://github.com/amirarshad52/SMS-Spam-Collection-Dataset)
-
----
-
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=amirarshad52&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=amirarshad52&layout=compact&theme=tokyonight)
-
----
-
-## 🤝 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aamir-arshad-40531725a/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/amirarshad52)
-
----
-
-⭐ Thank you for visiting my GitHub profile!
+</details>
