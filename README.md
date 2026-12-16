@@ -12,7 +12,7 @@ I’m Aamir Arshad. I build machine learning tools that run in the browser and c
 
 ## 🧠 Machine learning demos
 
-Try either demo without signing in. Both models run in your browser, so your inputs stay on your device.
+Try all three demos without signing in. The models run in your browser, so your inputs stay on your device.
 
 ### [SMS Spam Detector](https://github.com/amirarshad52/SMS-Spam-Collection-Dataset)
 
@@ -31,6 +31,18 @@ Change one answer in a sample student profile and see whether the prediction shi
 [![Live demo](https://img.shields.io/badge/Live_demo-087F71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://social-media-impact-amirarshad52.mauvejam4096.chatgpt.site) [![Source code](https://img.shields.io/badge/Source_code-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52/social-media-impact-on-life-predictor)
 
 **[Model evaluation](https://github.com/amirarshad52/social-media-impact-on-life-predictor#limitations)** · Gradient Boosting scored 93.53% macro F1 on 900 held-out records. Only 33 belonged to the Negative class.
+
+`Python`  `scikit-learn`  `FastAPI`  `Vite`
+
+### [Student Depression Predictor](https://github.com/amirarshad52/student-depression-predictor)
+
+Change a fictional student profile and select **Compare models** to see how Random Forest, Decision Tree and Naive Bayes classify the same survey record. The predictions reflect survey labels and cannot diagnose depression.
+
+[![Live demo](https://img.shields.io/badge/Live_demo-087F71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aamirarshad52-student-depression-predictor.static.hf.space/) [![Source code](https://img.shields.io/badge/Source_code-26354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirarshad52/student-depression-predictor)
+
+**[Model comparison](https://github.com/amirarshad52/student-depression-predictor#what-the-results-mean)** · Random Forest reached 98.88% accuracy on 893 test records. It missed 9 Yes records and raised 1 false alarm.
+
+[![Student Depression Predictor showing all three model predictions](https://raw.githubusercontent.com/amirarshad52/student-depression-predictor/main/web_page_image.png)](https://aamirarshad52-student-depression-predictor.static.hf.space/)
 
 `Python`  `scikit-learn`  `FastAPI`  `Vite`
 
