@@ -42,8 +42,6 @@ Change a fictional student profile and select **Compare models** to see how Rand
 
 **[Model comparison](https://github.com/amirarshad52/student-depression-predictor#what-the-results-mean)** · Random Forest reached 98.88% accuracy on 893 test records. It missed 9 Yes records and raised 1 false alarm.
 
-[![Student Depression Predictor showing all three model predictions](https://raw.githubusercontent.com/amirarshad52/student-depression-predictor/main/web_page_image.png)](https://aamirarshad52-student-depression-predictor.static.hf.space/)
-
 `Python`  `scikit-learn`  `FastAPI`  `Vite`
 
 ## 📚 Library applications
